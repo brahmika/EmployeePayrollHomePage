@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+}
+
+.header {
+  background-color: white;
+  padding: 15px 120px;
+}
+
+.logo-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-content img {
+  width: 50px;
+}
+
+.emp-text {
+  color: #82a70c;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.emp-payroll {
+  color: #42515f;
+}
+
+.main-content {
+  padding: 40px 120px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.emp-detail-text {
+  font-size: 28px;
+  color: #42515f;
+  font-weight: bold;
+}
+
+.emp-count {
+  background-color: #82a70c;
+  color: white;
+  border-radius: 50%;
+  font-size: 16px;
+  padding: 4px 9px;
+  margin-left: 8px;
+}
+
+.add-button {
+  background-color: #82a70c;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 5px;
+  font-size: 16px;
+}
